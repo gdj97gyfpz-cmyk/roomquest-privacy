@@ -15,7 +15,7 @@ weniger Tage.
 - Für den Fotovergleich: ein Gerät, das **Apple Intelligence** unterstützt (z. B. iPhone 15 Pro
   oder neuer), mit eingeschaltetem Apple Intelligence: Einstellungen › Apple Intelligence & Siri.
 - Für eigene Geräte von Eltern und Kind: iCloud auf allen Geräten.
-- Version 1.0: ein Kind und ein Zimmer pro Haushalt.
+- Version 1.0: ein Kind pro Haushalt, mit einem oder mehreren Zimmern.
 
 ### Häufige Fragen
 
@@ -75,7 +75,7 @@ Please **don't send photos of the child's room**. We usually answer within a few
 - For the photo comparison: a device that supports **Apple Intelligence** (e.g. iPhone 15 Pro or
   later), with Apple Intelligence turned on: Settings › Apple Intelligence & Siri.
 - For separate parent and child devices: iCloud on every device.
-- Version 1.0: one child and one room per household.
+- Version 1.0: one child per household, with one or more rooms.
 
 ### Frequently asked questions
 
