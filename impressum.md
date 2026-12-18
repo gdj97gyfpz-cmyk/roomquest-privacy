@@ -11,6 +11,7 @@ Deutschland
 
 ### Kontakt
 
+Telefon: [+49 170 1130063](tel:+491701130063)  
 E-Mail: [maburger@gmx.de](mailto:maburger@gmx.de)
 
 ### Datenschutz
@@ -29,6 +30,7 @@ Germany
 
 ### Contact
 
+Phone: [+49 170 1130063](tel:+491701130063)  
 Email: [maburger@gmx.de](mailto:maburger@gmx.de)
 
 ### Privacy
