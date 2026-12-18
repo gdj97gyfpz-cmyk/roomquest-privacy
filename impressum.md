@@ -41,4 +41,4 @@ How personal data is processed in the RoomQuest app and on this website is expla
 
 ---
 
-[Datenschutzerklärung / Privacy Policy](./) · [Impressum / Legal Notice](impressum.html)
+[Datenschutzerklärung / Privacy Policy](./) · [Impressum / Legal Notice](impressum.html) · [Hilfe / Support](support.html)

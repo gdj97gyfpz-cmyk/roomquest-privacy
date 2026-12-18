@@ -228,4 +228,4 @@ If RoomQuest changes so that it processes other data, we will update this policy
 
 ---
 
-[Datenschutzerklärung / Privacy Policy](./) · [Impressum / Legal Notice](impressum.html)
+[Datenschutzerklärung / Privacy Policy](./) · [Impressum / Legal Notice](impressum.html) · [Hilfe / Support](support.html)
