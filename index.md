@@ -224,3 +224,8 @@ You have the right of access, rectification, erasure, restriction of processing,
 
 If RoomQuest changes so that it processes other data, we will update this policy beforehand. For a new recipient of photos or a new consent text, the app asks the parents again.
 
+
+
+---
+
+[Datenschutzerklärung / Privacy Policy](./) · [Impressum / Legal Notice](impressum.html)
